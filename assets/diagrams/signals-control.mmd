@@ -1,0 +1,52 @@
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "DejaVu Sans, Arial, sans-serif", "fontSize": "17px", "primaryTextColor": "#1d2126", "lineColor": "#444"}, "flowchart": {"nodeSpacing": 28, "rankSpacing": 70, "padding": 10}}}%%
+flowchart LR
+  subgraph IN["Inputs (signal types only)"]
+    direction TB
+    PT["Pressure transducer (DATAQ, 0-5,000 psi)<br/>analog 0.5-4.5 V, ratiometric on 5 V"]
+    RPM1["RPM option A: Hall sensor on jackshaft<br/>digital pulse"]
+    RPM2["RPM option B: ignition primary tap<br/>through 47-100 kOhm resistor and optocoupler<br/>digital pulse"]
+    TT["Oil temperature sensor<br/>10K NTC thermistor, resistance signal"]
+    LC["Load cell CAS SBA-250L on torque arm<br/>strain gauge bridge, 3 mV/V"]
+  end
+
+  MCU["David's own microcontroller<br/>(no AiM logger)"]
+
+  subgraph CALC["Calculated values"]
+    direction TB
+    TQ["Torque at crank from pressure<br/>crank lb-ft = psi / 70.6<br/>(70.6 psi per crank lb-ft at 4:1)"]
+    ERPM["Engine rpm from jackshaft rpm<br/>engine rpm = 4 x jackshaft rpm<br/>(4:1 chain drive)"]
+    HP["Power<br/>hp = lb-ft x engine rpm / 5,252"]
+    CMP["Cross-check: load cell force x 1.0 ft arm<br/>gives pump torque (second torque reading)"]
+  end
+
+  subgraph OUT["Outputs"]
+    direction TB
+    SERVO["Throttle servo<br/>servo PWM position signal"]
+    LV["Load valve control<br/>set by hand on RV42-16S-50;<br/>optional proportional relief + PWM driver upgrade"]
+    IGN["Ignition cut<br/>switched output, on overspeed or shutdown"]
+    FAN["Cooler fan, AKG 12 V, 10 A<br/>switched output through relay"]
+  end
+
+  PT --> MCU
+  RPM1 --> MCU
+  RPM2 --> MCU
+  TT --> MCU
+  LC --> MCU
+  MCU --> TQ
+  MCU --> ERPM
+  TQ --> HP
+  ERPM --> HP
+  LC -.-> CMP
+  MCU --> SERVO
+  MCU --> LV
+  MCU --> IGN
+  MCU --> FAN
+
+  classDef inp fill:#e8f1fa,stroke:#1f6fb2,stroke-width:2px
+  classDef mcu fill:#fff3d6,stroke:#b9770e,stroke-width:3px
+  classDef calc fill:#eef7ee,stroke:#2e7d32,stroke-width:2px
+  classDef outp fill:#f8e8e6,stroke:#c0392b,stroke-width:2px
+  class PT,RPM1,RPM2,TT,LC inp
+  class MCU mcu
+  class TQ,ERPM,HP,CMP calc
+  class SERVO,LV,IGN,FAN outp

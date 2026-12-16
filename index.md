@@ -18,8 +18,37 @@ Open-loop hydraulic dyno for the Bandolero Vanguard 570: Dynamic GP-F25-70-P-C p
 
 > **Read before ordering.** At 4:1 the pump turns only 1,400 rpm at the 5,600 limiter, so overspeed is no longer tight. The trade is torque: the 2,750 psi safety relief caps crank torque at about 38.9 lb-ft, so the most the dyno can absorb is about 36.9 hp at 4,985 rpm and 41.5 hp at 5,600 rpm. The load valve (Hydro Custom RV42-16S-50) is out of stock at Bailey; the MROHub listing shows a sale price but no stock. The chosen 10 gal tank is an eBay listing whose baffle and other ports are not shown.
 
+## Drawings and diagrams
+
+Concept drawings and diagrams of the dyno as specified in this parts list. They are illustrations, not fabrication drawings.
+
+### 1. Layout: side and top views
+
+![Dyno layout, side view and top view, concept sketch not to scale](assets/diagrams/dyno-layout.svg)
+
+Concept sketch, not to scale, of the Briggs 570 cc Vanguard V-twin driving the Dynamic GP-F25-70-P-C pump through the #40 chain (15T to 60T, 4:1), the jackshaft on two pillow blocks and the L150 jaw coupling. The pump sits in a cradle that pivots on the pump shaft axis, and its 1.0 ft torque arm presses on the CAS SBA-250L load cell; the 10 gal reservoir, AKG DCS16-12 fan cooler, load valve and hoses are shown alongside.
+
+### 2. Hydraulic circuit and flow
+
+![Hydraulic circuit and flow schematic](assets/diagrams/hydraulic-circuit.svg)
+
+Flow runs from the 10 gal tank's 2 in suction port through the strainer and ball valve to the pump, then through the pressure line past the transducer and gauge to the RV42-16S-50 load valve, with the 2,750 psi safety relief in parallel. The return goes through the 25 micron filter and the AKG cooler, which has the 65 psi bypass check in parallel, and back to the tank through the diffuser. There is no unloading or dump valve.
+
+### 3. Measurement and control signals
+
+![Measurement and control signal diagram](assets/diagrams/signals-control.svg)
+
+Inputs to David's own microcontroller (no AiM logger): the 0.5-4.5 V pressure transducer, RPM from a Hall sensor on the jackshaft or an ignition-primary tap through a 47-100 kOhm resistor and an optocoupler, the oil temperature thermistor, and the load cell. Outputs are the throttle servo, load valve control (set by hand, with the optional proportional relief upgrade), ignition cut and the cooler fan; the diagram also shows crank lb-ft = psi / 70.6 and hp = lb-ft x engine rpm / 5,252. Signal and interface types only.
+
+### 4. Dyno run process
+
+![Dyno run process flowchart](assets/diagrams/dyno-run-process.svg)
+
+The run sequence: pre-checks (oil level, chain and guard, hoses, suction valve open), warm-up, set the load valve, throttle sweep or hold (60 s or less), logging, and cool-down before the next run. The safety panel shows overspeed (rev limit 5,600 rpm), which cuts ignition and closes the throttle and never dumps the load, the oil temperature limits (warn 65 C, shut down 75 C, hard limit 80 C), and the 2,750 psi safety relief.
+
 ## Contents
 
+- Drawings and diagrams
 - Design basis
 - Max hp and chain rating
 - Drive

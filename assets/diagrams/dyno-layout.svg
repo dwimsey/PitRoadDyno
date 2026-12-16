@@ -1,0 +1,310 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1500" viewBox="0 0 1700 1500" font-family="DejaVu Sans, Noto Sans, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="850.0" y="48.0" font-size="32" text-anchor="middle" font-weight="bold" fill="#22272e">PitRoadDyno Hydraulic Engine Dyno: Layout (concept sketch, not to scale)</text>
+<text x="850.0" y="80.0" font-size="18" text-anchor="middle" font-weight="normal" fill="#444">Briggs 570 cc Vanguard V-twin  →  #40 chain, 15T crank sprocket to 60T jackshaft sprocket (4:1)  →  jackshaft  →  L150 jaw coupling  →  Dynamic GP-F25-70-P-C gear pump</text>
+<text x="50.0" y="128.0" font-size="24" text-anchor="start" font-weight="bold" fill="#22272e">SIDE VIEW</text>
+<text x="195.0" y="128.0" font-size="16" text-anchor="start" font-weight="normal" fill="#555">(from the chain side; the crank sits above and behind the jackshaft)</text>
+<rect x="40.0" y="620.0" width="1620.0" height="24.0" rx="0" fill="#d5dbe0" stroke="#22272e" stroke-width="2"/>
+<line x1="40.0" y1="644.0" x2="1660.0" y2="644.0" stroke="#22272e" stroke-width="3"/>
+<rect x="70.0" y="440.0" width="230.0" height="180.0" rx="0" fill="#e3e7ea" stroke="#22272e" stroke-width="2"/>
+<rect x="80.0" y="327.0" width="210.0" height="110.0" rx="10" fill="#4f5b66" stroke="#22272e" stroke-width="2"/>
+<polyline points="168.8,315.4 111.4,233.5 63.9,266.7 121.2,348.6 168.8,315.4" fill="#6b7785" stroke="#22272e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="164.1" y1="296.5" x2="105.1" y2="337.8" stroke="#22272e" stroke-width="1.3"/>
+<line x1="153.6" y1="281.6" x2="94.7" y2="322.9" stroke="#22272e" stroke-width="1.3"/>
+<line x1="143.2" y1="266.7" x2="84.2" y2="308.0" stroke="#22272e" stroke-width="1.3"/>
+<line x1="132.8" y1="251.8" x2="73.8" y2="293.1" stroke="#22272e" stroke-width="1.3"/>
+<polyline points="248.8,348.6 306.1,266.7 258.6,233.5 201.2,315.4 248.8,348.6" fill="#6b7785" stroke="#22272e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="264.9" y1="337.8" x2="205.9" y2="296.5" stroke="#22272e" stroke-width="1.3"/>
+<line x1="275.3" y1="322.9" x2="216.4" y2="281.6" stroke="#22272e" stroke-width="1.3"/>
+<line x1="285.8" y1="308.0" x2="226.8" y2="266.7" stroke="#22272e" stroke-width="1.3"/>
+<line x1="296.2" y1="293.1" x2="237.2" y2="251.8" stroke="#22272e" stroke-width="1.3"/>
+<circle cx="185.0" cy="390.0" r="10.0" fill="#1b1f24" stroke="#1b1f24" stroke-width="1"/>
+<text x="185.0" y="408.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#fff">crank PTO</text>
+<rect x="290.0" y="292.0" width="130.0" height="16.0" rx="0" fill="#8d99a6" stroke="#22272e" stroke-width="1.5"/>
+<line x1="399.9" y1="303.3" x2="431.1" y2="496.8" stroke="#d9822b" stroke-width="5"/>
+<line x1="437.1" y1="288.9" x2="544.0" y2="453.3" stroke="#d9822b" stroke-width="5"/>
+<path d="M399.9,303.3 A20.4,20.4 0 0 1 437.1,288.9" fill="none" stroke="#d9822b" stroke-width="5"/>
+<path d="M431.1,496.8 A61.8,61.8 0 1 0 544.0,453.3" fill="none" stroke="#d9822b" stroke-width="5"/>
+<circle cx="420.0" cy="300.0" r="17.4" fill="#eef0f2" stroke="#22272e" stroke-width="2"/>
+<line x1="433.4" y1="300.0" x2="437.4" y2="300.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="431.6" y1="306.7" x2="435.1" y2="308.7" stroke="#22272e" stroke-width="1.2"/>
+<line x1="426.7" y1="311.6" x2="428.7" y2="315.1" stroke="#22272e" stroke-width="1.2"/>
+<line x1="420.0" y1="313.4" x2="420.0" y2="317.4" stroke="#22272e" stroke-width="1.2"/>
+<line x1="413.3" y1="311.6" x2="411.3" y2="315.1" stroke="#22272e" stroke-width="1.2"/>
+<line x1="408.4" y1="306.7" x2="404.9" y2="308.7" stroke="#22272e" stroke-width="1.2"/>
+<line x1="406.6" y1="300.0" x2="402.6" y2="300.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="408.4" y1="293.3" x2="404.9" y2="291.3" stroke="#22272e" stroke-width="1.2"/>
+<line x1="413.3" y1="288.4" x2="411.3" y2="284.9" stroke="#22272e" stroke-width="1.2"/>
+<line x1="420.0" y1="286.6" x2="420.0" y2="282.6" stroke="#22272e" stroke-width="1.2"/>
+<line x1="426.7" y1="288.4" x2="428.7" y2="284.9" stroke="#22272e" stroke-width="1.2"/>
+<line x1="431.6" y1="293.3" x2="435.1" y2="291.3" stroke="#22272e" stroke-width="1.2"/>
+<circle cx="420.0" cy="300.0" r="14.3" fill="none" stroke="#a7b0b8" stroke-width="1.2"/>
+<circle cx="420.0" cy="300.0" r="6.0" fill="#8d99a6" stroke="#22272e" stroke-width="1.5"/>
+<circle cx="420.0" cy="300.0" r="3.0" fill="#333" stroke="#333" stroke-width="1"/>
+<circle cx="492.1" cy="487.0" r="58.8" fill="#eef0f2" stroke="#22272e" stroke-width="2"/>
+<line x1="546.9" y1="487.0" x2="550.9" y2="487.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="545.4" y1="500.1" x2="549.2" y2="501.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="540.7" y1="512.4" x2="544.2" y2="514.3" stroke="#22272e" stroke-width="1.2"/>
+<line x1="533.2" y1="523.3" x2="536.2" y2="526.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="523.3" y1="532.1" x2="525.5" y2="535.4" stroke="#22272e" stroke-width="1.2"/>
+<line x1="511.6" y1="538.2" x2="513.0" y2="541.9" stroke="#22272e" stroke-width="1.2"/>
+<line x1="498.7" y1="541.4" x2="499.2" y2="545.3" stroke="#22272e" stroke-width="1.2"/>
+<line x1="485.5" y1="541.4" x2="485.1" y2="545.3" stroke="#22272e" stroke-width="1.2"/>
+<line x1="472.7" y1="538.2" x2="471.3" y2="541.9" stroke="#22272e" stroke-width="1.2"/>
+<line x1="461.0" y1="532.1" x2="458.7" y2="535.4" stroke="#22272e" stroke-width="1.2"/>
+<line x1="451.1" y1="523.3" x2="448.1" y2="526.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="443.6" y1="512.4" x2="440.1" y2="514.3" stroke="#22272e" stroke-width="1.2"/>
+<line x1="438.9" y1="500.1" x2="435.1" y2="501.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="437.3" y1="487.0" x2="433.3" y2="487.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="438.9" y1="473.8" x2="435.1" y2="472.9" stroke="#22272e" stroke-width="1.2"/>
+<line x1="443.6" y1="461.5" x2="440.1" y2="459.6" stroke="#22272e" stroke-width="1.2"/>
+<line x1="451.1" y1="450.6" x2="448.1" y2="448.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="461.0" y1="441.9" x2="458.7" y2="438.6" stroke="#22272e" stroke-width="1.2"/>
+<line x1="472.7" y1="435.7" x2="471.3" y2="432.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="485.5" y1="432.6" x2="485.1" y2="428.6" stroke="#22272e" stroke-width="1.2"/>
+<line x1="498.7" y1="432.6" x2="499.2" y2="428.6" stroke="#22272e" stroke-width="1.2"/>
+<line x1="511.6" y1="435.7" x2="513.0" y2="432.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="523.3" y1="441.9" x2="525.5" y2="438.6" stroke="#22272e" stroke-width="1.2"/>
+<line x1="533.2" y1="450.6" x2="536.2" y2="448.0" stroke="#22272e" stroke-width="1.2"/>
+<line x1="540.7" y1="461.5" x2="544.2" y2="459.6" stroke="#22272e" stroke-width="1.2"/>
+<line x1="545.4" y1="473.8" x2="549.2" y2="472.9" stroke="#22272e" stroke-width="1.2"/>
+<circle cx="492.1" cy="487.0" r="48.2" fill="none" stroke="#a7b0b8" stroke-width="1.2"/>
+<circle cx="492.1" cy="487.0" r="8.2" fill="#8d99a6" stroke="#22272e" stroke-width="1.5"/>
+<circle cx="492.1" cy="487.0" r="3.7" fill="#333" stroke="#333" stroke-width="1"/>
+<circle cx="503.1" cy="362.9" r="12.0" fill="#e0e3e6" stroke="#22272e" stroke-width="2"/>
+<circle cx="503.1" cy="362.9" r="4.0" fill="#333" stroke="#333" stroke-width="1"/>
+<rect x="376.6" y="258.6" width="200.3" height="311.2" rx="36" fill="none" stroke="#5f6b76" stroke-width="2.5" stroke-dasharray="11 7"/>
+<rect x="492.1" y="479.0" width="477.9" height="16.0" rx="0" fill="#c3cbd3" stroke="#22272e" stroke-width="1.5"/>
+<polyline points="686.0,620.0 754.0,620.0 744.0,517.0 696.0,517.0" fill="#8d99a6" stroke="#22272e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="690.0" y="459.0" width="60.0" height="58.0" rx="8" fill="#8d99a6" stroke="#22272e" stroke-width="2"/>
+<circle cx="720.0" cy="487.0" r="10.0" fill="#eef0f2" stroke="#22272e" stroke-width="1.5"/>
+<polyline points="846.0,620.0 914.0,620.0 904.0,517.0 856.0,517.0" fill="#8d99a6" stroke="#22272e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="850.0" y="459.0" width="60.0" height="58.0" rx="8" fill="#8d99a6" stroke="#22272e" stroke-width="2"/>
+<circle cx="880.0" cy="487.0" r="10.0" fill="#eef0f2" stroke="#22272e" stroke-width="1.5"/>
+<rect x="970.0" y="455.0" width="30.0" height="64.0" rx="3" fill="#5f6b76" stroke="#22272e" stroke-width="2"/>
+<rect x="1000.0" y="460.0" width="20.0" height="54.0" rx="0" fill="#f2c14e" stroke="#22272e" stroke-width="1.5"/>
+<rect x="1020.0" y="455.0" width="30.0" height="64.0" rx="3" fill="#5f6b76" stroke="#22272e" stroke-width="2"/>
+<rect x="1064.0" y="423.0" width="146.0" height="128.0" rx="6" fill="#3f6f8f" stroke="#22272e" stroke-width="2"/>
+<rect x="1050.0" y="415.0" width="16.0" height="144.0" rx="0" fill="#8d99a6" stroke="#22272e" stroke-width="2"/>
+<text x="1136.0" y="481.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#fff">Dynamic</text>
+<text x="1136.0" y="501.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#fff">GP-F25-70-P-C</text>
+<text x="1136.0" y="521.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#fff">gear pump</text>
+<rect x="1044.0" y="551.0" width="172.0" height="16.0" rx="0" fill="#d9cbea" stroke="#7b4fa3" stroke-width="2"/>
+<rect x="1080.0" y="567.0" width="100.0" height="53.0" rx="0" fill="#ece4f4" stroke="#7b4fa3" stroke-width="2"/>
+<rect x="1216.0" y="549.0" width="50.0" height="14.0" rx="0" fill="#d9cbea" stroke="#7b4fa3" stroke-width="2"/>
+<rect x="1266.0" y="515.0" width="34.0" height="92.0" rx="5" fill="#f3ecf9" stroke="#7b4fa3" stroke-width="2.5"/>
+<circle cx="1283.0" cy="530.0" r="6.0" fill="#fff" stroke="#7b4fa3" stroke-width="1.5"/>
+<circle cx="1283.0" cy="592.0" r="6.0" fill="#fff" stroke="#7b4fa3" stroke-width="1.5"/>
+<rect x="1275.0" y="607.0" width="16.0" height="13.0" rx="0" fill="#7b4fa3" stroke="#7b4fa3" stroke-width="1"/>
+<rect x="1425.0" y="450.0" width="14.0" height="170.0" rx="0" fill="#8d99a6" stroke="#22272e" stroke-width="1.5"/>
+<rect x="1611.0" y="450.0" width="14.0" height="170.0" rx="0" fill="#8d99a6" stroke="#22272e" stroke-width="1.5"/>
+<rect x="1400.0" y="270.0" width="250.0" height="180.0" rx="0" fill="#dfe7ee" stroke="#22272e" stroke-width="2"/>
+<rect x="1403.0" y="318.0" width="244.0" height="129.0" rx="0" fill="#f4e6b8" stroke="none" stroke-width="0"/>
+<line x1="1403.0" y1="318.0" x2="1647.0" y2="318.0" stroke="#b8962e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1525.0" y="300.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#22272e">10 gal reservoir</text>
+<text x="1525.0" y="360.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b5510">ISO 46 AW oil</text>
+<rect x="1384.0" y="405.0" width="16.0" height="24.0" rx="0" fill="#8d99a6" stroke="#22272e" stroke-width="1.5"/>
+<text x="1410.0" y="392.0" font-size="13" text-anchor="start" font-weight="normal" fill="#22272e">2" suction port</text>
+<polyline points="1384.0,417.0 1345.0,417.0 1345.0,487.0 1210.0,487.0" fill="none" stroke="#22272e" stroke-width="12.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1384.0,417.0 1345.0,417.0 1345.0,487.0 1210.0,487.0" fill="none" stroke="#1f6fb2" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1329.0" y="470.0" width="32.0" height="34.0" rx="0" fill="#fff" stroke="#1f6fb2" stroke-width="2.5"/>
+<line x1="1337.0" y1="495.0" x2="1353.0" y2="479.0" stroke="#1f6fb2" stroke-width="2.5"/>
+<polygon points="1312.0,487.0 1328.0,494.0 1328.0,480.0" fill="#1f6fb2" stroke="#fff" stroke-width="1"/>
+<polyline points="1136.0,423.0 1136.0,411.0 1212.0,411.0" fill="none" stroke="#22272e" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1136.0,423.0 1136.0,411.0 1212.0,411.0" fill="none" stroke="#c0392b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1136.0,411.0 1136.0,316.0 1222.0,316.0" fill="none" stroke="#22272e" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1136.0,411.0 1136.0,316.0 1222.0,316.0" fill="none" stroke="#c0392b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1212.0" y="380.0" width="132.0" height="62.0" rx="5" fill="#f8dcd8" stroke="#c0392b" stroke-width="2.5"/>
+<text x="1278.0" y="406.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#22272e">Load valve</text>
+<text x="1278.0" y="424.3" font-size="15" text-anchor="middle" font-weight="bold" fill="#22272e">RV42-16S-50</text>
+<rect x="1222.0" y="285.0" width="132.0" height="62.0" rx="5" fill="#fbeacc" stroke="#b9770e" stroke-width="2.5"/>
+<text x="1288.0" y="311.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#22272e">Safety relief</text>
+<text x="1288.0" y="329.3" font-size="15" text-anchor="middle" font-weight="bold" fill="#22272e">2,750 psi fixed</text>
+<polygon points="1136.0,462.0 1129.0,478.0 1143.0,478.0" fill="#c0392b" stroke="#fff" stroke-width="1"/>
+<rect x="1400.0" y="160.0" width="250.0" height="84.0" rx="4" fill="#e8eef5" stroke="#22272e" stroke-width="2"/>
+<line x1="1414.0" y1="168.0" x2="1414.0" y2="236.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="1441.0" y1="168.0" x2="1441.0" y2="236.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="1468.0" y1="168.0" x2="1468.0" y2="236.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="1495.0" y1="168.0" x2="1495.0" y2="236.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="1522.0" y1="168.0" x2="1522.0" y2="236.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="1549.0" y1="168.0" x2="1549.0" y2="236.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="1576.0" y1="168.0" x2="1576.0" y2="236.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="1603.0" y1="168.0" x2="1603.0" y2="236.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="1630.0" y1="168.0" x2="1630.0" y2="236.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<circle cx="1525.0" cy="202.0" r="27.0" fill="#ffffff" stroke="#22272e" stroke-width="2"/>
+<line x1="1525.0" y1="202.0" x2="1545.7" y2="209.5" stroke="#4a6fa5" stroke-width="5"/>
+<line x1="1525.0" y1="202.0" x2="1508.1" y2="216.1" stroke="#4a6fa5" stroke-width="5"/>
+<line x1="1525.0" y1="202.0" x2="1521.2" y2="180.3" stroke="#4a6fa5" stroke-width="5"/>
+<circle cx="1525.0" cy="202.0" r="4.0" fill="#4a6fa5" stroke="#4a6fa5" stroke-width="1"/>
+<polyline points="1344.0,411.0 1376.0,411.0 1376.0,202.0 1400.0,202.0" fill="none" stroke="#22272e" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1344.0,411.0 1376.0,411.0 1376.0,202.0 1400.0,202.0" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1354.0,316.0 1376.0,316.0" fill="none" stroke="#22272e" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1354.0,316.0 1376.0,316.0" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1650.0,202.0 1676.0,202.0 1676.0,290.0 1650.0,290.0" fill="none" stroke="#22272e" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1650.0,202.0 1676.0,202.0 1676.0,290.0 1650.0,290.0" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1376.0,327.0 1369.0,343.0 1383.0,343.0" fill="#1f6fb2" stroke="#fff" stroke-width="1"/>
+<polyline points="1376.0,202.0 1376.0,140.0 1676.0,140.0 1676.0,202.0" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 5"/>
+<rect x="1480.0" y="127.0" width="96.0" height="26.0" rx="0" fill="#fff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1528.0" y="145.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#22272e">65 psi bypass</text>
+<polyline points="120.0,210.5 150.0,262.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150.0" cy="262.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="120.0" y="185.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Briggs 570 cc</text>
+<text x="120.0" y="204.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Vanguard V-twin</text>
+<polyline points="62.0,584.0 72.0,560.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.0" cy="560.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="50.0" y="600.0" font-size="16" text-anchor="start" font-weight="normal" fill="#22272e">Engine mount</text>
+<polyline points="300.0,206.0 416.0,281.6" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="416.0" cy="281.6" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="300.0" y="200.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">15T crank sprocket (#40)</text>
+<polyline points="600.0,178.0 562.9,292.6" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="562.9" cy="292.6" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="560.0" y="165.0" font-size="16" text-anchor="start" font-weight="normal" fill="#22272e">Chain guard (fabricated,</text>
+<text x="560.0" y="184.5" font-size="16" text-anchor="start" font-weight="normal" fill="#22272e">dashed outline)</text>
+<polyline points="636.0,258.0 512.1,356.9" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="512.1" cy="356.9" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="640.0" y="250.0" font-size="16" text-anchor="start" font-weight="normal" fill="#22272e">16T slack-side</text>
+<text x="640.0" y="269.5" font-size="16" text-anchor="start" font-weight="normal" fill="#22272e">chain idler</text>
+<polyline points="636.0,326.0 630.0,326.0 600.0,326.0 530.5,411.1" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="530.5" cy="411.1" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="640.0" y="330.0" font-size="16" text-anchor="start" font-weight="normal" fill="#22272e">#40 chain, 4:1</text>
+<polyline points="318.0,572.0 452.1,539.8" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="452.1" cy="539.8" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="318.0" y="590.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">60T jackshaft sprocket</text>
+<text x="318.0" y="609.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">(#40, about 9.8 in OD)</text>
+<polyline points="770.0,666.0 770.0,618.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="770.0" cy="618.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="770.0" y="682.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Jackshaft, 1 in, carried on</text>
+<text x="770.0" y="701.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">2 pillow blocks (UCP205-16)</text>
+<polyline points="935.0,411.0 1010.0,455.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1010.0" cy="455.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="935.0" y="405.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">L150 jaw coupling</text>
+<polyline points="1090.0,666.0 1130.0,618.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1130.0" cy="618.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="1090.0" y="682.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Pump cradle on trunnion bearings,</text>
+<text x="1090.0" y="701.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">pivots on the pump shaft axis</text>
+<polyline points="1283.0,609.0 1283.0,720.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1283.0" cy="720.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="1283.0" y="740.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">1.0 ft torque arm to</text>
+<text x="1283.0" y="759.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">CAS SBA-250L load cell</text>
+<polyline points="1345.0,493.0 1345.0,626.0 1455.0,718.0 1455.0,728.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1455.0" cy="728.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="1455.0" y="748.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">2 in suction hose</text>
+<text x="1455.0" y="767.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">(blue) and 2 in</text>
+<text x="1455.0" y="787.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">ball valve</text>
+<polyline points="1432.0,575.0 1560.0,640.0 1560.0,666.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1560.0" cy="666.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="1655.0" y="682.0" font-size="16" text-anchor="end" font-weight="normal" fill="#22272e">Tank stand (flooded</text>
+<text x="1655.0" y="701.5" font-size="16" text-anchor="end" font-weight="normal" fill="#22272e">suction: tank bottom</text>
+<text x="1655.0" y="721.0" font-size="16" text-anchor="end" font-weight="normal" fill="#22272e">above pump inlet)</text>
+<polyline points="880.0,225.5 1106.0,423.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1106.0" cy="423.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="880.0" y="200.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Dynamic GP-F25-70-P-C pump</text>
+<text x="880.0" y="219.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">SAE B 2-bolt mount, 7/8 in keyed shaft</text>
+<polyline points="985.0,325.5 1136.0,345.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1136.0" cy="345.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="985.0" y="300.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Pressure hose,</text>
+<text x="985.0" y="319.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">3/4 in (red)</text>
+<polyline points="1300.0,122.0 1430.0,160.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1430.0" cy="160.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="1390.0" y="128.0" font-size="16" text-anchor="end" font-weight="normal" fill="#22272e">AKG DCS16-12 oil cooler with 12 V fan</text>
+<text x="50.0" y="880.0" font-size="24" text-anchor="start" font-weight="bold" fill="#22272e">TOP VIEW</text>
+<text x="195.0" y="880.0" font-size="16" text-anchor="start" font-weight="normal" fill="#555">(looking down; the crank and jackshaft are parallel, offset by the chain center distance)</text>
+<rect x="70.0" y="890.0" width="230.0" height="180.0" rx="10" fill="#4f5b66" stroke="#22272e" stroke-width="2"/>
+<rect x="28.0" y="942.0" width="42.0" height="76.0" rx="0" fill="#6b7785" stroke="#22272e" stroke-width="2"/>
+<text x="185.0" y="976.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#fff">Briggs 570 cc</text>
+<text x="185.0" y="998.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#fff">Vanguard V-twin</text>
+<rect x="300.0" y="972.0" width="120.0" height="16.0" rx="0" fill="#8d99a6" stroke="#22272e" stroke-width="1.5"/>
+<rect x="414.0" y="962.6" width="12.0" height="34.8" rx="0" fill="#d9822b" stroke="#22272e" stroke-width="2"/>
+<rect x="411.0" y="1121.2" width="18.0" height="117.6" rx="0" fill="#f6d7b0" stroke="#22272e" stroke-width="2"/>
+<line x1="408.0" y1="962.6" x2="408.0" y2="1121.2" stroke="#d9822b" stroke-width="4"/>
+<line x1="432.0" y1="997.4" x2="432.0" y2="1238.8" stroke="#d9822b" stroke-width="4"/>
+<rect x="386.0" y="936.6" width="68.0" height="328.2" rx="16" fill="none" stroke="#5f6b76" stroke-width="2.5" stroke-dasharray="11 7"/>
+<rect x="429.0" y="1172.0" width="511.0" height="16.0" rx="0" fill="#c3cbd3" stroke="#22272e" stroke-width="1.5"/>
+<rect x="680.0" y="1146.0" width="80.0" height="68.0" rx="6" fill="#8d99a6" stroke="#22272e" stroke-width="2"/>
+<circle cx="692.0" cy="1158.0" r="4.0" fill="#333" stroke="#333" stroke-width="1"/>
+<circle cx="692.0" cy="1202.0" r="4.0" fill="#333" stroke="#333" stroke-width="1"/>
+<circle cx="748.0" cy="1158.0" r="4.0" fill="#333" stroke="#333" stroke-width="1"/>
+<circle cx="748.0" cy="1202.0" r="4.0" fill="#333" stroke="#333" stroke-width="1"/>
+<rect x="840.0" y="1146.0" width="80.0" height="68.0" rx="6" fill="#8d99a6" stroke="#22272e" stroke-width="2"/>
+<circle cx="852.0" cy="1158.0" r="4.0" fill="#333" stroke="#333" stroke-width="1"/>
+<circle cx="852.0" cy="1202.0" r="4.0" fill="#333" stroke="#333" stroke-width="1"/>
+<circle cx="908.0" cy="1158.0" r="4.0" fill="#333" stroke="#333" stroke-width="1"/>
+<circle cx="908.0" cy="1202.0" r="4.0" fill="#333" stroke="#333" stroke-width="1"/>
+<rect x="970.0" y="1148.0" width="30.0" height="64.0" rx="3" fill="#5f6b76" stroke="#22272e" stroke-width="2"/>
+<rect x="1000.0" y="1153.0" width="20.0" height="54.0" rx="0" fill="#f2c14e" stroke="#22272e" stroke-width="1.5"/>
+<rect x="1020.0" y="1148.0" width="30.0" height="64.0" rx="3" fill="#5f6b76" stroke="#22272e" stroke-width="2"/>
+<rect x="1064.0" y="1122.0" width="146.0" height="116.0" rx="6" fill="#3f6f8f" stroke="#22272e" stroke-width="2"/>
+<rect x="1050.0" y="1114.0" width="16.0" height="132.0" rx="0" fill="#8d99a6" stroke="#22272e" stroke-width="2"/>
+<text x="1136.0" y="1186.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#fff">Dynamic pump</text>
+<rect x="1042.0" y="1100.0" width="176.0" height="160.0" rx="0" fill="none" stroke="#7b4fa3" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="1128.0" y="1030.0" width="16.0" height="70.0" rx="0" fill="#d9cbea" stroke="#7b4fa3" stroke-width="2"/>
+<rect x="1108.0" y="986.0" width="56.0" height="44.0" rx="5" fill="#f3ecf9" stroke="#7b4fa3" stroke-width="2.5"/>
+<text x="1136.0" y="1013.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#7b4fa3">load cell</text>
+<rect x="1400.0" y="920.0" width="250.0" height="170.0" rx="0" fill="#dfe7ee" stroke="#22272e" stroke-width="2"/>
+<text x="1525.0" y="1000.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#22272e">10 gal reservoir</text>
+<text x="1525.0" y="1023.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">2" suction port</text>
+<rect x="1400.0" y="1140.0" width="250.0" height="130.0" rx="4" fill="#e8eef5" stroke="#22272e" stroke-width="2"/>
+<circle cx="1525.0" cy="1202.0" r="42.0" fill="#ffffff" stroke="#22272e" stroke-width="2"/>
+<line x1="1525.0" y1="1202.0" x2="1559.8" y2="1214.7" stroke="#4a6fa5" stroke-width="5"/>
+<line x1="1525.0" y1="1202.0" x2="1496.7" y2="1225.8" stroke="#4a6fa5" stroke-width="5"/>
+<line x1="1525.0" y1="1202.0" x2="1518.6" y2="1165.6" stroke="#4a6fa5" stroke-width="5"/>
+<circle cx="1525.0" cy="1202.0" r="4.0" fill="#4a6fa5" stroke="#4a6fa5" stroke-width="1"/>
+<text x="1525.0" y="1264.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">AKG DCS16-12 cooler, 12 V fan</text>
+<polyline points="1400.0,1065.0 1310.0,1065.0 1310.0,1238.0 1180.0,1238.0" fill="none" stroke="#22272e" stroke-width="11.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1400.0,1065.0 1310.0,1065.0 1310.0,1238.0 1180.0,1238.0" fill="none" stroke="#1f6fb2" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1330.0" y="1049.0" width="30.0" height="32.0" rx="0" fill="#fff" stroke="#1f6fb2" stroke-width="2.5"/>
+<polygon points="1310.0,1128.0 1317.0,1112.0 1303.0,1112.0" fill="#1f6fb2" stroke="#fff" stroke-width="1"/>
+<polyline points="1136.0,1122.0 1136.0,1040.0 1250.0,1040.0" fill="none" stroke="#22272e" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1136.0,1122.0 1136.0,1040.0 1250.0,1040.0" fill="none" stroke="#c0392b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1250.0" y="1010.0" width="110.0" height="60.0" rx="5" fill="#f8dcd8" stroke="#c0392b" stroke-width="2.5"/>
+<text x="1305.0" y="1045.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#22272e">Load valve</text>
+<polyline points="1360.0,1040.0 1380.0,1040.0 1380.0,1202.0 1400.0,1202.0" fill="none" stroke="#22272e" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1360.0,1040.0 1380.0,1040.0 1380.0,1202.0 1400.0,1202.0" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1650.0,1202.0 1676.0,1202.0 1676.0,1005.0 1650.0,1005.0" fill="none" stroke="#22272e" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1650.0,1202.0 1676.0,1202.0 1676.0,1005.0 1650.0,1005.0" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="516.0,930.0 422.0,962.6" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="422.0" cy="962.6" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="520.0" y="925.0" font-size="16" text-anchor="start" font-weight="normal" fill="#22272e">Crank PTO and 15T</text>
+<text x="520.0" y="944.5" font-size="16" text-anchor="start" font-weight="normal" fill="#22272e">crank sprocket</text>
+<polyline points="496.0,1320.0 420.0,1238.8" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="420.0" cy="1238.8" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="500.0" y="1325.0" font-size="16" text-anchor="start" font-weight="normal" fill="#22272e">60T jackshaft sprocket</text>
+<polyline points="250.0,1242.0 386.0,1090.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="386.0" cy="1090.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="250.0" y="1260.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Chain guard</text>
+<text x="250.0" y="1279.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">(dashed outline)</text>
+<polyline points="800.0,1307.0 800.0,1214.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="800.0" cy="1214.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="800.0" y="1325.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Jackshaft on 2 pillow blocks</text>
+<polyline points="1010.0,1096.0 1010.0,1148.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1010.0" cy="1148.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="1010.0" y="1090.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">L150 jaw coupling</text>
+<polyline points="1130.0,1307.0 1130.0,1260.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1130.0" cy="1260.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="1130.0" y="1325.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Cradle (dashed) pivots</text>
+<text x="1130.0" y="1344.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">on the pump shaft axis</text>
+<polyline points="880.0,975.5 1108.0,1008.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1108.0" cy="1008.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="880.0" y="950.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Torque arm and CAS</text>
+<text x="880.0" y="969.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">SBA-250L load cell</text>
+<polyline points="1305.0,985.5 1305.0,1010.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1305.0" cy="1010.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="1305.0" y="960.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">Load valve on the</text>
+<text x="1305.0" y="979.5" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">pressure manifold</text>
+<polyline points="1330.0,1272.0 1310.0,1196.0" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1310.0" cy="1196.0" r="3.0" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="1330.0" y="1290.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#22272e">2 in suction hose</text>
+<line x1="50.0" y1="1380.0" x2="90.0" y2="1380.0" stroke="#c0392b" stroke-width="6"/>
+<text x="98.0" y="1385.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">Pressure hose</text>
+<line x1="240.0" y1="1380.0" x2="280.0" y2="1380.0" stroke="#1f6fb2" stroke-width="8"/>
+<text x="288.0" y="1385.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">Suction and return hose</text>
+<line x1="510.0" y1="1380.0" x2="550.0" y2="1380.0" stroke="#d9822b" stroke-width="5"/>
+<text x="558.0" y="1385.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">#40 chain</text>
+<line x1="660.0" y1="1380.0" x2="700.0" y2="1380.0" stroke="#5f6b76" stroke-width="2.5" stroke-dasharray="11 7"/>
+<text x="708.0" y="1385.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">Chain guard</text>
+<line x1="820.0" y1="1380.0" x2="860.0" y2="1380.0" stroke="#7b4fa3" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="868.0" y="1385.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">Cradle and torque arm</text>
+<text x="50.0" y="1420.0" font-size="15" text-anchor="start" font-weight="normal" fill="#444">Load cell: the pump sits in a cradle that pivots on the pump shaft axis; pump reaction torque turns the 1.0 ft torque arm against the CAS SBA-250L load cell.</text>
+<text x="50.0" y="1438.3" font-size="15" text-anchor="start" font-weight="normal" fill="#444">Concept sketch, not to scale. Sprocket sizes and the chain center distance (about 16.7 in) are drawn in rough proportion; hydraulic routing is schematic.</text>
+<text x="1650.0" y="1385.0" font-size="15" text-anchor="end" font-weight="normal" fill="#555" font-style="italic">Concept sketch, not to scale</text>
+</svg>

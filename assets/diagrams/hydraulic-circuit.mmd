@@ -1,0 +1,16 @@
+%% PitRoadDyno hydraulic circuit, Mermaid source (the published diagram is hydraulic-circuit.svg)
+%% Open loop. No unloading or dump valve.
+flowchart LR
+  TANK["10 gal tank<br/>2 in suction port"] --> STR["100 mesh suction strainer"]
+  STR --> BV["2 in ball valve<br/>(lock or tag open)"]
+  BV -- "SAE-20 inlet" --> PUMP["Dynamic GP-F25-70-P-C pump"]
+  PUMP -- "SAE-16 outlet" --> TEE["Pressure tee:<br/>DATAQ 0-5,000 psi transducer<br/>and gauge, each through a snubber"]
+  TEE --> LV["Load valve<br/>Hydro Custom RV42-16S-50<br/>floor 725 psi"]
+  TEE --> RV["FluiDyne safety relief<br/>fixed at 2,750 psi"]
+  LV --> FILT["Return filter<br/>25 micron, 55 gpm"]
+  RV -- "overflow" --> FILT
+  FILT --> COOL["AKG DCS16-12 cooler<br/>12 V fan"]
+  FILT -. "65 psi bypass check" .-> DIFF
+  COOL --> DIFF["Return diffuser<br/>below oil level"]
+  DIFF --> TANK
+  TT["Oil temp sensor<br/>10K thermistor, in tank or pump inlet"] -.-> TANK

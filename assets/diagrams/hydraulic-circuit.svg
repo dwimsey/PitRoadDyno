@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1240" viewBox="0 0 1800 1240" font-family="DejaVu Sans, Noto Sans, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="900.0" y="48.0" font-size="32" text-anchor="middle" font-weight="bold" fill="#22272e">PitRoadDyno Hydraulic Circuit and Flow (open loop, no unloading or dump valve)</text>
+<text x="900.0" y="80.0" font-size="18" text-anchor="middle" font-weight="normal" fill="#444">Tank to pump, pump to the load valve that sets torque; the safety relief protects the pressure side; oil returns through the filter and fan cooler</text>
+<polyline points="60.0,300.0 60.0,1000.0 340.0,1000.0 340.0,300.0" fill="none" stroke="#22272e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="63.0" y="420.0" width="274.0" height="577.0" rx="0" fill="#f4e6b8" stroke="none" stroke-width="0"/>
+<line x1="63.0" y1="420.0" x2="337.0" y2="420.0" stroke="#b8962e" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="200.0" y="365.0" font-size="21" text-anchor="middle" font-weight="bold" fill="#22272e">10 gal reservoir</text>
+<text x="200.0" y="391.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#555">(vented to atmosphere)</text>
+<text x="120.0" y="470.0" font-size="16" text-anchor="start" font-weight="normal" fill="#6b5510">ISO 46 AW oil</text>
+<rect x="90.0" y="520.0" width="150.0" height="54.0" rx="4" fill="#eaf4ea" stroke="#2e7d32" stroke-width="2"/>
+<text x="165.0" y="542.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#22272e">Oil temp sensor</text>
+<text x="165.0" y="558.2" font-size="13" text-anchor="middle" font-weight="bold" fill="#22272e">10K thermistor</text>
+<line x1="165.0" y1="574.0" x2="165.0" y2="600.0" stroke="#2e7d32" stroke-width="2"/>
+<circle cx="165.0" cy="606.0" r="6.0" fill="#eaf4ea" stroke="#2e7d32" stroke-width="2"/>
+<text x="165.0" y="634.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#2e7d32">in tank or pump inlet</text>
+<rect x="250.0" y="640.0" width="44.0" height="110.0" rx="0" fill="#fff" stroke="#1f6fb2" stroke-width="2.5"/>
+<circle cx="259.0" cy="656.0" r="3.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<circle cx="285.0" cy="656.0" r="3.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<circle cx="259.0" cy="681.0" r="3.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<circle cx="285.0" cy="681.0" r="3.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<circle cx="259.0" cy="706.0" r="3.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<circle cx="285.0" cy="706.0" r="3.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<circle cx="259.0" cy="731.0" r="3.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<circle cx="285.0" cy="731.0" r="3.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<text x="272.0" y="776.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#22272e">Return diffuser</text>
+<text x="272.0" y="792.2" font-size="13" text-anchor="middle" font-weight="normal" fill="#22272e">(below oil level)</text>
+<rect x="230.0" y="860.0" width="80.0" height="60.0" rx="0" fill="#fff" stroke="#22272e" stroke-width="2"/>
+<line x1="238.0" y1="864.0" x2="232.0" y2="916.0" stroke="#777" stroke-width="1.2"/>
+<line x1="253.0" y1="864.0" x2="247.0" y2="916.0" stroke="#777" stroke-width="1.2"/>
+<line x1="268.0" y1="864.0" x2="262.0" y2="916.0" stroke="#777" stroke-width="1.2"/>
+<line x1="283.0" y1="864.0" x2="277.0" y2="916.0" stroke="#777" stroke-width="1.2"/>
+<line x1="298.0" y1="864.0" x2="292.0" y2="916.0" stroke="#777" stroke-width="1.2"/>
+<text x="270.0" y="946.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#22272e">100 mesh suction</text>
+<text x="270.0" y="962.2" font-size="13" text-anchor="middle" font-weight="normal" fill="#22272e">strainer, 2 in</text>
+<polyline points="310.0,890.0 600.0,890.0" fill="none" stroke="#1f6fb2" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="422.0,870.0 422.0,910.0 450.0,890.0 422.0,870.0" fill="#fff" stroke="#1f6fb2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="478.0,870.0 478.0,910.0 450.0,890.0 478.0,870.0" fill="#fff" stroke="#1f6fb2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="450.0" y1="890.0" x2="450.0" y2="854.0" stroke="#22272e" stroke-width="2"/>
+<line x1="436.0" y1="854.0" x2="464.0" y2="854.0" stroke="#22272e" stroke-width="2"/>
+<text x="450.0" y="940.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">2 in ball valve</text>
+<text x="450.0" y="957.5" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">(lock/tag open)</text>
+<polygon points="555.0,890.0 535.0,881.0 535.0,899.0" fill="#1f6fb2"/>
+<text x="348.0" y="872.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1f6fb2">2" suction port</text>
+<text x="350.0" y="1040.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#22272e"></text>
+<circle cx="670.0" cy="890.0" r="64.0" fill="#eaf1f7" stroke="#22272e" stroke-width="3"/>
+<polygon points="642,858 706,890 642,922" fill="#22272e"/>
+<line x1="670.0" y1="954.0" x2="670.0" y2="990.0" stroke="#22272e" stroke-width="4"/>
+<text x="670.0" y="1014.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#22272e">Drive: jackshaft through</text>
+<text x="670.0" y="1030.2" font-size="13" text-anchor="middle" font-weight="normal" fill="#22272e">L150 jaw coupling</text>
+<text x="598.0" y="874.0" font-size="13" text-anchor="end" font-weight="normal" fill="#22272e">SAE-20 inlet</text>
+<text x="670.0" y="1085.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#22272e">Dynamic GP-F25-70-P-C gear pump, 4.27 cu in</text>
+<text x="670.0" y="1106.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">1,400 rpm and about 25.9 gpm at 5,600 engine rpm</text>
+<polyline points="670.0,826.0 670.0,200.0 1640.0,200.0" fill="none" stroke="#c0392b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="658.0" y="640.0" font-size="13" text-anchor="end" font-weight="normal" fill="#22272e">SAE-16 outlet</text>
+<polygon points="670.0,490.0 661.0,510.0 679.0,510.0" fill="#c0392b"/>
+<polygon points="750.0,200.0 730.0,191.0 730.0,209.0" fill="#c0392b"/>
+<text x="60.0" y="150.0" font-size="18" text-anchor="start" font-weight="bold" fill="#c0392b">PRESSURE SIDE (red)</text>
+<text x="60.0" y="174.0" font-size="14" text-anchor="start" font-weight="normal" fill="#c0392b">3/4 in hose, 4,000 psi working</text>
+<text x="900.0" y="184.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#c0392b">Pressure line to load valve</text>
+<circle cx="830.0" cy="200.0" r="6.0" fill="#c0392b" stroke="#c0392b" stroke-width="1"/>
+<polyline points="830.0,200.0 830.0,260.0" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="812.0" y="260.0" width="36.0" height="18.0" rx="0" fill="#fff" stroke="#22272e" stroke-width="1.5"/>
+<text x="856.0" y="274.0" font-size="12" text-anchor="start" font-weight="normal" fill="#22272e">snubber</text>
+<polyline points="830.0,278.0 830.0,300.0" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="830.0" cy="332.0" r="32.0" fill="#fff" stroke="#22272e" stroke-width="2.5"/>
+<text x="830.0" y="338.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#22272e">PT</text>
+<text x="830.0" y="392.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">DATAQ pressure transducer</text>
+<text x="830.0" y="409.5" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">0-5,000 psi, 0.5-4.5 V output</text>
+<circle cx="1060.0" cy="200.0" r="6.0" fill="#c0392b" stroke="#c0392b" stroke-width="1"/>
+<polyline points="1060.0,200.0 1060.0,260.0" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1042.0" y="260.0" width="36.0" height="18.0" rx="0" fill="#fff" stroke="#22272e" stroke-width="1.5"/>
+<text x="1086.0" y="274.0" font-size="12" text-anchor="start" font-weight="normal" fill="#22272e">snubber</text>
+<polyline points="1060.0,278.0 1060.0,300.0" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1060.0" cy="332.0" r="32.0" fill="#fff" stroke="#22272e" stroke-width="2.5"/>
+<text x="1060.0" y="338.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#22272e">PG</text>
+<text x="1060.0" y="392.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">Mechanical gauge, 0-5,000 psi</text>
+<text x="1060.0" y="409.5" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">glycerin filled</text>
+<circle cx="1230.0" cy="200.0" r="6.0" fill="#c0392b" stroke="#c0392b" stroke-width="1"/>
+<polyline points="1230.0,200.0 1230.0,330.0" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1185.0" y="330.0" width="90.0" height="90.0" rx="0" fill="#fbeacc" stroke="#b9770e" stroke-width="2.5"/>
+<line x1="1208.0" y1="404.0" x2="1252.0" y2="346.0" stroke="#22272e" stroke-width="2.5"/>
+<polygon points="1256.2,340.4 1242.2,347.4 1253.4,355.8" fill="#22272e"/>
+<polyline points="1275.0,346.0 1281.0,358.0 1287.0,346.0 1293.0,358.0 1299.0,346.0 1305.0,358.0 1311.0,346.0" fill="none" stroke="#22272e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1230.0,420.0 1230.0,720.0" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1230.0,570.0 1239.0,550.0 1221.0,550.0" fill="#1f6fb2"/>
+<text x="1330.0" y="356.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">FluiDyne safety relief,</text>
+<text x="1330.0" y="374.8" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">fixed at 2,750 psi,</text>
+<text x="1330.0" y="393.5" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">in parallel, to return line</text>
+<rect x="1415.0" y="150.0" width="170.0" height="100.0" rx="5" fill="#f8dcd8" stroke="#c0392b" stroke-width="2.5"/>
+<text x="1500.0" y="180.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#22272e">Load valve</text>
+<text x="1500.0" y="200.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#22272e">Hydro Custom</text>
+<text x="1500.0" y="220.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#22272e">RV42-16S-50</text>
+<line x1="1560.0" y1="142.0" x2="1590.0" y2="112.0" stroke="#22272e" stroke-width="2"/>
+<polygon points="1594.2,107.8 1581.5,112.0 1590.0,120.5" fill="#22272e"/>
+<text x="1596.0" y="108.0" font-size="13" text-anchor="start" font-weight="normal" fill="#22272e">adjustable</text>
+<text x="1500.0" y="280.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">Sets the pump load (torque)</text>
+<text x="1500.0" y="297.5" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">Floor 725 psi, about 10.3 lb-ft</text>
+<text x="1500.0" y="315.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">at the crank</text>
+<polygon points="1410.0,200.0 1390.0,191.0 1390.0,209.0" fill="#c0392b"/>
+<polyline points="1585.0,200.0 1640.0,200.0 1640.0,720.0" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1640.0,460.0 1649.0,440.0 1631.0,440.0" fill="#1f6fb2"/>
+<text x="1628.0" y="330.0" font-size="13" text-anchor="end" font-weight="normal" fill="#1f6fb2">valve outlet</text>
+<text x="1628.0" y="348.0" font-size="13" text-anchor="end" font-weight="normal" fill="#1f6fb2">to return</text>
+<polyline points="1640.0,720.0 686.0,720.0" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M686,720 A16,16 0 0 0 654,720" fill="none" stroke="#1f6fb2" stroke-width="6"/>
+<polyline points="654.0,720.0 272.0,720.0 272.0,640.0" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1230.0" cy="720.0" r="6.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<polygon points="1570.0,720.0 1590.0,729.0 1590.0,711.0" fill="#1f6fb2"/>
+<polygon points="272.0,670.0 263.0,690.0 281.0,690.0" fill="#1f6fb2"/>
+<polyline points="1110.0,676.0 1154.0,720.0 1110.0,764.0 1066.0,720.0" fill="#e2f0e6" stroke="#2e7d32" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1082.0" y1="702.0" x2="1138.0" y2="738.0" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="1110.0" y="792.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">Return filter, Lenz spin-on</text>
+<text x="1110.0" y="809.5" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">25 micron, 55 gpm,</text>
+<text x="1110.0" y="827.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">15 psi bypass</text>
+<polygon points="1170.0,720.0 1190.0,729.0 1190.0,711.0" fill="#1f6fb2"/>
+<text x="1360.0" y="704.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f6fb2">Return line</text>
+<rect x="740.0" y="670.0" width="220.0" height="100.0" rx="0" fill="#e8eef5" stroke="#22272e" stroke-width="2.5"/>
+<line x1="762.0" y1="680.0" x2="762.0" y2="760.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="793.0" y1="680.0" x2="793.0" y2="760.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="824.0" y1="680.0" x2="824.0" y2="760.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="855.0" y1="680.0" x2="855.0" y2="760.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="886.0" y1="680.0" x2="886.0" y2="760.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="917.0" y1="680.0" x2="917.0" y2="760.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<line x1="948.0" y1="680.0" x2="948.0" y2="760.0" stroke="#9fb3c8" stroke-width="1.5"/>
+<circle cx="850.0" cy="720.0" r="30.0" fill="#fff" stroke="#22272e" stroke-width="2"/>
+<line x1="850.0" y1="720.0" x2="872.6" y2="728.2" stroke="#4a6fa5" stroke-width="5"/>
+<line x1="850.0" y1="720.0" x2="831.6" y2="735.4" stroke="#4a6fa5" stroke-width="5"/>
+<line x1="850.0" y1="720.0" x2="845.8" y2="696.4" stroke="#4a6fa5" stroke-width="5"/>
+<text x="850.0" y="800.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">AKG DCS16-12 air-to-oil cooler</text>
+<text x="850.0" y="817.5" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">with 12 V fan (10 A)</text>
+<polygon points="1015.0,720.0 1035.0,729.0 1035.0,711.0" fill="#1f6fb2"/>
+<polygon points="470.0,720.0 490.0,729.0 490.0,711.0" fill="#1f6fb2"/>
+<polyline points="990.0,720.0 990.0,590.0 710.0,590.0 710.0,720.0" fill="none" stroke="#1f6fb2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/>
+<circle cx="990.0" cy="720.0" r="6.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<circle cx="710.0" cy="720.0" r="6.0" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="1"/>
+<rect x="810.0" y="566.0" width="80.0" height="48.0" rx="0" fill="#fff" stroke="#1f6fb2" stroke-width="2"/>
+<polyline points="872.0,576.0 872.0,604.0 842.0,590.0 872.0,576.0" fill="#d6e8f7" stroke="#1f6fb2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="840.0" y1="574.0" x2="840.0" y2="606.0" stroke="#1f6fb2" stroke-width="2.5"/>
+<text x="850.0" y="526.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">Anchor 65 psi bypass check,</text>
+<text x="850.0" y="543.5" font-size="14" text-anchor="middle" font-weight="normal" fill="#22272e">in parallel with the cooler</text>
+<text x="430.0" y="704.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#22272e"></text>
+<text x="60.0" y="1160.0" font-size="17" text-anchor="start" font-weight="bold" fill="#1f6fb2">SUCTION SIDE (blue): tank 2 in suction port, strainer, ball valve, 2 in hose to pump inlet.</text>
+<text x="60.0" y="1186.0" font-size="17" text-anchor="start" font-weight="bold" fill="#1f6fb2">RETURN SIDE (blue): low pressure, 1-1/2 in return hose, through filter and cooler back to the tank.</text>
+<line x1="1080.0" y1="1150.0" x2="1130.0" y2="1150.0" stroke="#c0392b" stroke-width="6"/>
+<text x="1140.0" y="1155.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">Pressure line</text>
+<line x1="1280.0" y1="1150.0" x2="1330.0" y2="1150.0" stroke="#1f6fb2" stroke-width="6"/>
+<text x="1340.0" y="1155.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">Return / suction line</text>
+<line x1="1540.0" y1="1150.0" x2="1590.0" y2="1150.0" stroke="#1f6fb2" stroke-width="4" stroke-dasharray="9 6"/>
+<text x="1600.0" y="1155.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">Cooler bypass</text>
+<polygon points="1115.0,1186.0 1095.0,1177.0 1095.0,1195.0" fill="#22272e"/>
+<text x="1140.0" y="1191.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">Flow direction</text>
+<text x="1340.0" y="1191.0" font-size="15" text-anchor="start" font-weight="normal" fill="#22272e">No unloading or dump valve is fitted.</text>
+</svg>

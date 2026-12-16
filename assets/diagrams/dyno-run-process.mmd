@@ -1,0 +1,41 @@
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "DejaVu Sans, Arial, sans-serif", "fontSize": "17px", "primaryTextColor": "#1d2126", "lineColor": "#444"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 45, "padding": 12}}}%%
+flowchart TB
+  START(["Start dyno session"]) --> PRE
+
+  subgraph PRE["1. Pre-checks"]
+    direction LR
+    P1["Oil level in the 10 gal tank<br/>and ISO 46 AW oil condition"]
+    P2["Chain guard fitted,<br/>chain lubed and checked for stretch"]
+    P3["Hoses and fittings secure,<br/>whip guards on pressure hoses"]
+    P4["Suction ball valve open<br/>(lock or tag it open)"]
+    P1 ~~~ P2 ~~~ P3 ~~~ P4
+  end
+
+  PRE --> WARM["2. Warm-up<br/>Run the engine up to the same starting<br/>oil temperature before every pull"]
+  WARM --> FAN["Turn the cooler fan on before the first run<br/>and leave it on between runs"]
+  FAN --> LOAD["3. Set the load valve<br/>RV42-16S-50 by hand<br/>(floor 725 psi, about 10.3 lb-ft at the crank)"]
+  LOAD --> SWEEP["4. Throttle sweep or steady hold<br/>Throttle servo opens the throttle;<br/>each run lasts 60 s or less"]
+  SWEEP --> LOG["5. Logging on David's microcontroller<br/>Pressure, rpm, oil temperature, load cell<br/>crank lb-ft = psi / 70.6<br/>hp = lb-ft x engine rpm / 5,252"]
+  LOG --> COOL["6. Cool-down between runs<br/>Cooler fan stays on; wait until oil is back<br/>to the same starting temperature"]
+  COOL --> MORE{"Another run?"}
+  MORE -- "Yes" --> WARM
+  MORE -- "No" --> END(["End of session: close throttle,<br/>stop engine, check chain and hoses"])
+
+  subgraph SAFE["Safety monitoring during every run"]
+    direction TB
+    OS["Overspeed<br/>Rev limit 5,600 rpm; trip near 5,700"] --> OSA["Cut ignition and close the throttle.<br/>Never dump the load."]
+    OT["Oil temperature"] --> OT1["65 C: warning"]
+    OT --> OT2["75 C: shut down"]
+    OT --> OT3["80 C: hard limit, do not exceed"]
+    PR["Pressure"] --> PR1["2,750 psi: safety relief opens<br/>and limits pressure (about 38.9 lb-ft at the crank)"]
+  end
+
+  SWEEP -. "monitored by" .-> SAFE
+
+  classDef step fill:#e8f1fa,stroke:#1f6fb2,stroke-width:2px
+  classDef grp fill:#f7f9fb,stroke:#8d99a6,stroke-width:1.5px
+  classDef safe fill:#fdecea,stroke:#c0392b,stroke-width:2px
+  classDef term fill:#eef7ee,stroke:#2e7d32,stroke-width:2px
+  class P1,P2,P3,P4,WARM,FAN,LOAD,SWEEP,LOG,COOL step
+  class OS,OSA,OT,OT1,OT2,OT3,PR,PR1 safe
+  class START,END,MORE term

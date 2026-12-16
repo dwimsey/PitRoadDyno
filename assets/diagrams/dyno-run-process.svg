@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120" font-family="DejaVu Sans, Noto Sans, Arial, sans-serif">
+<defs>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="900.0" y="48.0" font-size="32" text-anchor="middle" font-weight="bold" fill="#1d2126">PitRoadDyno Dyno Run Process</text>
+<text x="900.0" y="80.0" font-size="18" text-anchor="middle" font-weight="normal" fill="#444">Pre-checks, warm-up, load setting, sweep, logging and cool-down, with the safety limits that are watched during every run</text>
+<rect x="40.0" y="130.0" width="170.0" height="60.0" rx="30" fill="#eef7ee" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="125.0" y="166.0" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">Start session</text>
+<rect x="260.0" y="115.0" width="1500.0" height="150.0" rx="12" fill="#f7f9fb" stroke="#8d99a6" stroke-width="1.8" stroke-dasharray="8 5"/>
+<text x="276.0" y="141.0" font-size="18" text-anchor="start" font-weight="bold" fill="#1d2126">1. Pre-checks</text>
+<rect x="290.0" y="155.0" width="345.0" height="92.0" rx="10" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="462.5" y="186.3" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Oil level</text>
+<text x="462.5" y="210.1" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">10 gal tank filled with</text>
+<text x="462.5" y="229.9" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">ISO 46 AW oil</text>
+<rect x="655.0" y="155.0" width="345.0" height="92.0" rx="10" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="827.5" y="186.3" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Chain and guard</text>
+<text x="827.5" y="210.1" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Chain guard fitted; chain</text>
+<text x="827.5" y="229.9" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">lubed and checked for stretch</text>
+<rect x="1020.0" y="155.0" width="345.0" height="92.0" rx="10" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="1192.5" y="186.3" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Hoses</text>
+<text x="1192.5" y="210.1" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Hoses and fittings secure;</text>
+<text x="1192.5" y="229.9" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">whip guards on pressure hoses</text>
+<rect x="1385.0" y="155.0" width="345.0" height="92.0" rx="10" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="1557.5" y="186.3" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Suction valve</text>
+<text x="1557.5" y="210.1" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">2 in suction ball valve open;</text>
+<text x="1557.5" y="229.9" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">lock or tag it open</text>
+<line x1="210.0" y1="160.0" x2="260.0" y2="160.0" stroke="#444" stroke-width="2.2" marker-end="url(#m)"/>
+<rect x="40.0" y="350.0" width="300.0" height="130.0" rx="10" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="190.0" y="390.7" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">2. Warm-up</text>
+<text x="190.0" y="414.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Bring the engine to the same</text>
+<text x="190.0" y="434.3" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">starting oil temperature</text>
+<text x="190.0" y="454.1" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">before every pull</text>
+<rect x="390.0" y="350.0" width="300.0" height="130.0" rx="10" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="540.0" y="390.7" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">3. Set the load valve</text>
+<text x="540.0" y="414.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">RV42-16S-50, set by hand</text>
+<text x="540.0" y="434.3" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Floor 725 psi, about</text>
+<text x="540.0" y="454.1" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">10.3 lb-ft at the crank</text>
+<rect x="740.0" y="350.0" width="330.0" height="130.0" rx="10" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="905.0" y="390.7" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">4. Throttle sweep or hold</text>
+<text x="905.0" y="414.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Throttle servo opens throttle;</text>
+<text x="905.0" y="434.3" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">sweep or steady-state hold;</text>
+<text x="905.0" y="454.1" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">each run lasts 60 s or less</text>
+<rect x="1120.0" y="350.0" width="330.0" height="130.0" rx="10" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="1285.0" y="390.7" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">5. Logging</text>
+<text x="1285.0" y="414.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">On David's microcontroller:</text>
+<text x="1285.0" y="434.3" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">pressure, rpm, oil temperature,</text>
+<text x="1285.0" y="454.1" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">load cell; compute torque and hp</text>
+<rect x="1500.0" y="350.0" width="260.0" height="130.0" rx="10" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="1630.0" y="390.7" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">6. Cool-down</text>
+<text x="1630.0" y="414.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Fan stays on between runs;</text>
+<text x="1630.0" y="434.3" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">wait until oil is back to</text>
+<text x="1630.0" y="454.1" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">the starting temperature</text>
+<polyline points="1010.0,265.0 1010.0,310.0 190.0,310.0 190.0,350.0" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#m)"/>
+<line x1="340.0" y1="415.0" x2="390.0" y2="415.0" stroke="#444" stroke-width="2.2" marker-end="url(#m)"/>
+<line x1="690.0" y1="415.0" x2="740.0" y2="415.0" stroke="#444" stroke-width="2.2" marker-end="url(#m)"/>
+<line x1="1070.0" y1="415.0" x2="1120.0" y2="415.0" stroke="#444" stroke-width="2.2" marker-end="url(#m)"/>
+<line x1="1450.0" y1="415.0" x2="1500.0" y2="415.0" stroke="#444" stroke-width="2.2" marker-end="url(#m)"/>
+<polygon points="1630,565.0 1745.0,620 1630,675.0 1515.0,620" fill="#eef7ee" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="1630.0" y="616.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Another</text>
+<text x="1630.0" y="638.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">run?</text>
+<line x1="1630.0" y1="480.0" x2="1630.0" y2="565.0" stroke="#444" stroke-width="2.2" marker-end="url(#m)"/>
+<polyline points="1515.0,620.0 190.0,620.0 190.0,480.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#mg)"/>
+<text x="1490.0" y="610.0" font-size="16" text-anchor="end" font-weight="bold" fill="#2e7d32">Yes</text>
+<text x="900.0" y="610.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#2e7d32">Next run: repeat warm-up check, load setting, sweep, logging and cool-down</text>
+<line x1="1630.0" y1="675.0" x2="1630.0" y2="720.0" stroke="#444" stroke-width="2.2" marker-end="url(#m)"/>
+<text x="1642.0" y="710.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1d2126">No</text>
+<rect x="1460.0" y="720.0" width="320.0" height="90.0" rx="10" fill="#eef7ee" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="1620.0" y="750.3" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">End of session</text>
+<text x="1620.0" y="774.1" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Close throttle, stop engine,</text>
+<text x="1620.0" y="793.9" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">check chain, guard and hoses</text>
+<rect x="40.0" y="720.0" width="1360.0" height="360.0" rx="12" fill="#fff8f7" stroke="#c0392b" stroke-width="2"/>
+<text x="60.0" y="754.0" font-size="19" text-anchor="start" font-weight="bold" fill="#c0392b">Safety monitoring during every run (watched by David's microcontroller and the hydraulic safety relief)</text>
+<rect x="60.0" y="780.0" width="420.0" height="120.0" rx="10" fill="#fdecea" stroke="#c0392b" stroke-width="2.2"/>
+<text x="270.0" y="825.6" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">Overspeed</text>
+<text x="270.0" y="849.4" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Rev limit 5,600 rpm;</text>
+<text x="270.0" y="869.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">trip near 5,700 engine rpm</text>
+<rect x="520.0" y="780.0" width="420.0" height="120.0" rx="10" fill="#fdecea" stroke="#c0392b" stroke-width="2.2"/>
+<text x="730.0" y="825.6" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">Response</text>
+<text x="730.0" y="849.4" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Cut ignition and close the throttle.</text>
+<text x="730.0" y="869.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Never dump the load.</text>
+<line x1="480.0" y1="840.0" x2="520.0" y2="840.0" stroke="#c0392b" stroke-width="2.2" marker-end="url(#mr)"/>
+<rect x="60.0" y="930.0" width="420.0" height="125.0" rx="10" fill="#fdecea" stroke="#c0392b" stroke-width="2.2"/>
+<text x="270.0" y="968.2" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">Oil temperature</text>
+<text x="270.0" y="992.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">65 C: warning</text>
+<text x="270.0" y="1011.8" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">75 C: shut down</text>
+<text x="270.0" y="1031.6" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">80 C: hard limit, do not exceed</text>
+<rect x="520.0" y="930.0" width="420.0" height="125.0" rx="10" fill="#fdecea" stroke="#c0392b" stroke-width="2.2"/>
+<text x="730.0" y="968.2" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">Pressure</text>
+<text x="730.0" y="992.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">2,750 psi: safety relief opens</text>
+<text x="730.0" y="1011.8" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">and limits pressure</text>
+<text x="730.0" y="1031.6" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">(about 38.9 lb-ft at the crank)</text>
+<rect x="980.0" y="780.0" width="400.0" height="275.0" rx="10" fill="#fff" stroke="#c0392b" stroke-width="2.2"/>
+<text x="1180.0" y="853.6" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d2126">Stop rule</text>
+<text x="1180.0" y="877.4" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Any shutdown condition ends</text>
+<text x="1180.0" y="897.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">the run: ignition cut and</text>
+<text x="1180.0" y="917.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">throttle closed.</text>
+<text x="1180.0" y="936.8" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126"></text>
+<text x="1180.0" y="956.6" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Let the oil cool with the</text>
+<text x="1180.0" y="976.4" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">cooler fan running before</text>
+<text x="1180.0" y="996.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">the next pull.</text>
+<polyline points="905.0,480.0 905.0,690.0 720.0,690.0 720.0,720.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#mr)"/>
+<text x="915.0" y="684.0" font-size="14" text-anchor="start" font-weight="normal" fill="#c0392b">monitored during the run</text>
+</svg>

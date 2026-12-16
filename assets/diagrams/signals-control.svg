@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1080" viewBox="0 0 1800 1080" font-family="DejaVu Sans, Noto Sans, Arial, sans-serif">
+<defs>
+<marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb2"/></marker>
+<marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="900.0" y="48.0" font-size="32" text-anchor="middle" font-weight="bold" fill="#1d2126">PitRoadDyno Measurement and Control Signals</text>
+<text x="900.0" y="80.0" font-size="18" text-anchor="middle" font-weight="normal" fill="#444">Signal and interface types only; David builds the sensor and controller electronics. Logging is on David's own microcontroller, not an AiM logger.</text>
+<text x="260.0" y="125.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f6fb2">INPUTS</text>
+<text x="750.0" y="125.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#b9770e">CONTROLLER</text>
+<text x="1190.0" y="125.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#2e7d32">CALCULATED VALUES</text>
+<text x="1605.0" y="125.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#c0392b">OUTPUTS</text>
+<rect x="40.0" y="150.0" width="440.0" height="100.0" rx="8" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="260.0" y="185.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Pressure transducer (DATAQ, 0-5,000 psi)</text>
+<text x="260.0" y="212.4" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Analog 0.5-4.5 V, ratiometric on 5 V</text>
+<text x="260.0" y="231.9" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Through a snubber</text>
+<rect x="40.0" y="275.0" width="440.0" height="125.0" rx="8" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="260.0" y="323.1" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">RPM: Hall sensor on the jackshaft</text>
+<text x="260.0" y="350.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Digital pulse</text>
+<text x="260.0" y="369.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Engine rpm = 4 x jackshaft rpm (4:1)</text>
+<rect x="40.0" y="425.0" width="440.0" height="125.0" rx="8" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="260.0" y="473.1" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">RPM alternative: ignition primary tap</text>
+<text x="260.0" y="500.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Through a 47-100 kOhm resistor</text>
+<text x="260.0" y="519.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">and an optocoupler, digital pulse</text>
+<rect x="40.0" y="575.0" width="440.0" height="100.0" rx="8" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="260.0" y="610.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Oil temperature sensor</text>
+<text x="260.0" y="637.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">10K NTC thermistor</text>
+<text x="260.0" y="657.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Resistance signal</text>
+<rect x="40.0" y="700.0" width="440.0" height="110.0" rx="8" fill="#e8f1fa" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="260.0" y="740.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Load cell CAS SBA-250L (torque arm)</text>
+<text x="260.0" y="767.5" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Strain gauge bridge, 3 mV/V</text>
+<text x="260.0" y="787.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Bridge excitation and amplifier input</text>
+<rect x="600.0" y="330.0" width="300.0" height="230.0" rx="8" fill="#fff3d6" stroke="#b9770e" stroke-width="3"/>
+<text x="750.0" y="400.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#1d2126">David's own</text>
+<text x="750.0" y="430.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#1d2126">microcontroller</text>
+<text x="750.0" y="460.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#1d2126">(no AiM logger)</text>
+<text x="750.0" y="500.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Reads sensors, logs data,</text>
+<text x="750.0" y="522.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">computes torque and hp,</text>
+<text x="750.0" y="544.0" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">runs safety trips</text>
+<polyline points="480.0,200.0 540.0,200.0 540.0,370.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="480.0,337.5 540.0,337.5 540.0,405.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="480.0,487.5 540.0,487.5 540.0,440.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="480.0,625.0 540.0,625.0 540.0,475.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="480.0,755.0 540.0,755.0 540.0,510.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<line x1="540.0" y1="370.0" x2="540.0" y2="510.0" stroke="#444" stroke-width="2"/>
+<line x1="540.0" y1="370.0" x2="600.0" y2="370.0" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+<line x1="540.0" y1="405.0" x2="600.0" y2="405.0" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+<line x1="540.0" y1="440.0" x2="600.0" y2="440.0" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+<line x1="540.0" y1="475.0" x2="600.0" y2="475.0" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+<line x1="540.0" y1="510.0" x2="600.0" y2="510.0" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+<rect x="1010.0" y="150.0" width="360.0" height="110.0" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="1190.0" y="180.8" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Crank torque from pressure</text>
+<text x="1190.0" y="207.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">crank lb-ft = psi / 70.6</text>
+<text x="1190.0" y="227.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">70.6 psi per crank lb-ft at 4:1</text>
+<text x="1190.0" y="246.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">34 lb-ft = about 2,400 psi</text>
+<rect x="1010.0" y="285.0" width="360.0" height="100.0" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="1190.0" y="310.9" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Engine rpm</text>
+<text x="1190.0" y="337.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">engine rpm = 4 x jackshaft rpm</text>
+<text x="1190.0" y="357.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">(from Hall sensor on jackshaft)</text>
+<text x="1190.0" y="376.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">or from ignition pulse timing</text>
+<rect x="1010.0" y="410.0" width="360.0" height="90.0" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="1190.0" y="450.4" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Power</text>
+<text x="1190.0" y="477.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">hp = lb-ft x engine rpm / 5,252</text>
+<rect x="1010.0" y="620.0" width="360.0" height="110.0" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="1190.0" y="650.9" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Load cell cross-check</text>
+<text x="1190.0" y="677.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">load cell force x 1.0 ft arm</text>
+<text x="1190.0" y="697.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">= pump torque</text>
+<text x="1190.0" y="716.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">(second, independent torque reading)</text>
+<polyline points="900.0,400.0 955.0,400.0 955.0,205.0 1010.0,205.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round" marker-end="url(#m)"/>
+<polyline points="900.0,430.0 975.0,430.0 975.0,335.0 1010.0,335.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round" marker-end="url(#m)"/>
+<polyline points="1370.0,205.0 1395.0,205.0 1395.0,440.0 1370.0,440.0" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round" marker-end="url(#mg)"/>
+<polyline points="1370.0,335.0 1385.0,335.0 1385.0,470.0 1370.0,470.0" fill="none" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round" marker-end="url(#mg)"/>
+<text x="1400.0" y="330.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2126"></text>
+<polyline points="420.0,810.0 420.0,840.0 990.0,840.0 990.0,675.0 1010.0,675.0" fill="none" stroke="#7b4fa3" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#m)"/>
+<text x="760.0" y="832.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#7b4fa3">load cell signal</text>
+<rect x="1440.0" y="150.0" width="330.0" height="100.0" rx="8" fill="#f8e8e6" stroke="#c0392b" stroke-width="2.2"/>
+<text x="1605.0" y="175.8" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Throttle servo</text>
+<text x="1605.0" y="202.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Servo PWM position signal</text>
+<text x="1605.0" y="222.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Holds or sweeps throttle;</text>
+<text x="1605.0" y="241.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">closes throttle on overspeed</text>
+<rect x="1440.0" y="290.0" width="330.0" height="110.0" rx="8" fill="#f8e8e6" stroke="#c0392b" stroke-width="2.2"/>
+<text x="1605.0" y="320.9" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Load valve control</text>
+<text x="1605.0" y="347.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">RV42-16S-50 is set by hand</text>
+<text x="1605.0" y="367.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Optional upgrade: proportional</text>
+<text x="1605.0" y="386.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">relief valve with PWM driver</text>
+<rect x="1440.0" y="440.0" width="330.0" height="110.0" rx="8" fill="#f8e8e6" stroke="#c0392b" stroke-width="2.2"/>
+<text x="1605.0" y="470.9" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Ignition cut</text>
+<text x="1605.0" y="497.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Switched output</text>
+<text x="1605.0" y="517.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Overspeed: cut ignition and</text>
+<text x="1605.0" y="536.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">close throttle, never dump load</text>
+<rect x="1440.0" y="590.0" width="330.0" height="100.0" rx="8" fill="#f8e8e6" stroke="#c0392b" stroke-width="2.2"/>
+<text x="1605.0" y="615.9" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d2126">Cooler fan (AKG, 12 V, 10 A)</text>
+<text x="1605.0" y="642.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">Switched output through a relay</text>
+<text x="1605.0" y="662.2" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">On before the first run and</text>
+<text x="1605.0" y="681.7" font-size="15" text-anchor="middle" font-weight="normal" fill="#1d2126">left on between runs</text>
+<polyline points="750.0,560.0 750.0,900.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="750.0" y1="900.0" x2="1415.0" y2="900.0" stroke="#c0392b" stroke-width="2"/>
+<polyline points="1415.0,900.0 1415.0,200.0 1440.0,200.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-linejoin="round" marker-end="url(#mr)"/>
+<polyline points="1415.0,900.0 1415.0,345.0 1440.0,345.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-linejoin="round" marker-end="url(#mr)"/>
+<polyline points="1415.0,900.0 1415.0,495.0 1440.0,495.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-linejoin="round" marker-end="url(#mr)"/>
+<polyline points="1415.0,900.0 1415.0,640.0 1440.0,640.0" fill="none" stroke="#c0392b" stroke-width="2" stroke-linejoin="round" marker-end="url(#mr)"/>
+<line x1="1415.0" y1="640.0" x2="1415.0" y2="900.0" stroke="#c0392b" stroke-width="2"/>
+<text x="1000.0" y="890.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#c0392b">Control outputs</text>
+<rect x="40.0" y="940.0" width="860.0" height="110.0" rx="8" fill="#fff8f0" stroke="#b9770e" stroke-width="2"/>
+<text x="60.0" y="968.0" font-size="17" text-anchor="start" font-weight="bold" fill="#1d2126">Safety actions</text>
+<text x="60.0" y="994.0" font-size="15" text-anchor="start" font-weight="normal" fill="#1d2126">Overspeed (rev limit 5,600 rpm; trip near 5,700): cut ignition and close the throttle. Never dump the load.</text>
+<text x="60.0" y="1018.0" font-size="15" text-anchor="start" font-weight="normal" fill="#1d2126">Oil temperature: warn at 65 C, shut down at 75 C, hard limit 80 C. Pressure is limited by the 2,750 psi safety relief.</text>
+<text x="940.0" y="968.0" font-size="17" text-anchor="start" font-weight="bold" fill="#1d2126">Math at 4:1</text>
+<text x="940.0" y="994.0" font-size="15" text-anchor="start" font-weight="normal" fill="#1d2126">crank lb-ft = psi / 70.6      hp = lb-ft x engine rpm / 5,252</text>
+<text x="940.0" y="1018.0" font-size="15" text-anchor="start" font-weight="normal" fill="#1d2126">Example: 2,400 psi / 70.6 = 34.0 lb-ft (real engine near peak torque)</text>
+</svg>
